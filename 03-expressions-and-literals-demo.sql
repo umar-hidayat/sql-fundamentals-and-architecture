@@ -14,6 +14,6 @@ FROM employees;
 SELECT
     employee_id,
     first_name,
-    hire_date,
+    hire_date
 FROM employees
 WHERE hire_date < '2000-12-31'; -- Date literal comparison

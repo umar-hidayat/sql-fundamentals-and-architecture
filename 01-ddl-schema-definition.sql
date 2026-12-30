@@ -7,7 +7,7 @@
 DROP TABLE IF EXISTS employees;
 
 -- Membuat Tabel Baru dengan tipe data terstruktur
-CREATE TABLE employess (
+CREATE TABLE employees (
     employee_id INT,
     first_name  VARCHAR(50),
     last_name   VARCHAR(50),
